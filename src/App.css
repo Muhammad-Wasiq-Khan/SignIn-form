@@ -1,0 +1,26 @@
+.box {
+  width: 40%;
+  margin: auto;
+  margin-top: 40px;
+  padding: 10px;
+  border-radius: 10px;
+  /* border: 1px black solid; */
+box-shadow: 5px 5px 15px 5px ;
+}
+
+.avatar {
+  display: flex;
+  align-self: center;
+  /* border: 1px black solid; */
+  margin-bottom: 5px !important;
+}
+
+.input-feild {
+  margin: auto !important;
+  margin-bottom: 10px !important;
+}
+
+.group {
+  display: flex;
+  justify-content: space-around;
+}
